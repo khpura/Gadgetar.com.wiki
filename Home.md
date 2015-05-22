@@ -4,6 +4,8 @@ Welcome to the Gadgetar.com wiki!
 
 Gadgetar.com has published / post thousands of deals covering categories like Electronics, Computers, Tablets, Laptops, Cell Phones, Video Games, Computer Hardware, Networking, Black Friday Deals, Cyber Monday Deals, Coupons, and printable in-store coupons valid over all major retail store including Best Buy, Staples, Amazon, Home Depot, Walmart, Sears, eBay, NewEgg, and JCpenny, etc. All coupons and deals are available exclusively to Gagdetar.com loyal followers and new visitors.
 
+![Gadgetar](http://www.phxnews.com/wp-content/uploads/2015/05/Untitled-13.jpg)
+
 
 
 History
