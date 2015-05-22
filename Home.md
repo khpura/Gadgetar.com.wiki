@@ -1,6 +1,6 @@
 Welcome to the Gadgetar.com wiki!
 
-Gadgetar.com is a free, trusted resource / website that publish handpicked shopping deals, and coupon codes by a group of experts.
+[Gadgetar.com](http://www.gadgetar.com) is a free, trusted resource / website that publish handpicked shopping deals, and coupon codes by a group of experts.
 
 Gadgetar.com has published / post thousands of deals covering categories like Electronics, Computers, Tablets, Laptops, Cell Phones, Video Games, Computer Hardware, Networking, Black Friday Deals, Cyber Monday Deals, Coupons, and printable in-store coupons valid over all major retail store including Best Buy, Staples, Amazon, Home Depot, Walmart, Sears, eBay, NewEgg, and JCpenny, etc. All coupons and deals are available exclusively to Gagdetar.com loyal followers and new visitors.
 
